@@ -3,3 +3,5 @@
 * nproc # num cpu
 * free -m # memory in MB
 `
+
+locate file # find file
