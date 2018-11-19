@@ -6,12 +6,6 @@ Bitbucket [bit.ly/cfg-l](http://bit.ly/cfg-l) |
 
 **Index:** 
 [wiki.browse](https://bitbucket.org/cfg604/_notes_/wiki/browse/) | 
-***  
-
-**Index**
-
-
-Links: gSite (Home) / Bitbucket / Github / Gitlab / 
-
-- add links to repo.internal parts:
-* Github repositories: https://github.com/cesarfloresg
+.  
+**NOTES:** 
+[Unix](https://raw.githubusercontent.com/cesarfloresg/NOTES/master/unix.sh) | 
